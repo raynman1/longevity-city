@@ -10,7 +10,7 @@ That’s the kind of place we want to build, starting with the people who alread
 
 We’ve written a first draft of the **Longevity City Blueprint**. It’s on GitHub so you can propose something, see what other people suggest, and change the document itself. You can reuse the blueprint wherever you live.
 
-The first thing we’d like to build together is a **Longevity Festival**. We’re aiming to announce it in March 2027. Picture live music, artists working in public, shared food, sauna sessions, and practical conversations about living well. Alongside that, we’re exploring how people who want health testing could find and follow up with local clinicians. The festival program, venue, and date are still open.
+The first thing we’d like to build together is a **Longevity Festival**. We’re looking at March or April 2027 and will announce the date once the venue and timing are confirmed. Picture live music, artists working in public, shared food, sauna sessions, and practical conversations about living well. Alongside that, we’re exploring how people who want health testing could find and follow up with local clinicians.
 
 If you make music, what would you put on the bill? If you’re raising kids here, what would make it easy to come for a few hours? If you work in health, what should happen after someone leaves a clinic with results they don’t understand? If you've already built a place people love to gather, we'd love to learn what made it work.
 

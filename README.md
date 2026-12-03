@@ -27,7 +27,7 @@ These are ideas for the blueprint. Which would you use? What would make it easie
 
 ## What's taking shape
 
-We're aiming to announce the first **Longevity Festival** in March 2027. The program, venue, and festival date are open. Bring an idea for that gathering or for everyday life after it.
+We're exploring March or April 2027 for the first **Longevity Festival**. We'll announce the date once the timing and venue are confirmed. Bring an idea for that gathering or for everyday life after it.
 
 | Open draft | What we're working on |
 | --- | --- |
