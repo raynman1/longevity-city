@@ -1,0 +1,30 @@
+name: Share an idea
+description: Suggest something you would want to see in Longevity City.
+body:
+  - type: markdown
+    attributes:
+      value: "A few sentences are enough. This is public. Keep contact details, health information, and confidential material out of your post."
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Where does it fit?
+      options:
+        - Live arts or music
+        - Food or gathering spaces
+        - Sauna, movement, or rest
+        - Health services and access
+        - Getting there and taking part
+        - Everyday life in the city
+        - Something else
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to see?
+      placeholder: "What would you come for? Who would it help?"
+    validations:
+      required: true
+  - type: textarea
+    id: first-step
+    attributes:
+      label: How could we try it?
+      description: "Tell us what you could bring, who we should learn from, or how you would start."
