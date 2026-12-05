@@ -34,6 +34,7 @@ We're exploring March or April 2027 for the first **Longevity Festival**. We'll 
 | Open draft | What we're working on |
 | --- | --- |
 | [Everyday life](blueprint/everyday-life.md) | Places and routines that could make Forest City feel like home |
+| [A base to come back to](blueprint/a-base-to-come-back-to.md) | Apartments, prepaid meals, and a way to pause your stay while you travel |
 | [Culture and the festival](blueprint/culture-and-festival.md) | Live art, music, food, sauna, and gathering spaces |
 | [Partner-led testing](blueprint/partner-led-testing.md) | Finding and following up with local clinicians and testing providers |
 | [Decision log](DECISIONS.md) | Ideas we adopt, questions we're still working on, and the reasons |
