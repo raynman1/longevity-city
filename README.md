@@ -6,6 +6,8 @@ What would make Forest City, Johor, a place you'd want to live well in, even aft
 
 This is an open working draft for the people who live and work here and the people who come to visit. Residents, local artists, clinicians, and operators bring first-hand knowledge of the place. Visiting biohackers can bring a different kind of experience. If you've built a walking group, helped run a sauna, or seen a clinic explain results especially well, tell us what made it work and what you would try here with the people who call Forest City home.
 
+[Read and share the public invitation](https://raynman1.github.io/longevity-city/).
+
 ## Picture an ordinary Saturday
 
 Maybe it starts with a slow walk by the water. By afternoon there's an artist working in public, a shared table, somewhere quiet to rest, and a sauna session for those who want it. A local band plays in the evening. Someone who wants to learn about health testing can find a local provider and knows who to ask about costs and follow-up.
@@ -36,6 +38,6 @@ We're exploring March or April 2027 for the first **Longevity Festival**. We'll 
 | [Partner-led testing](blueprint/partner-led-testing.md) | Finding and following up with local clinicians and testing providers |
 | [Decision log](DECISIONS.md) | Ideas we adopt, questions we're still working on, and the reasons |
 
-[Read the draft invitation](LAUNCH-ARTICLE.md). Get oriented with [Nomads City](https://nomads.city/) and see a local provider model at [Longevity Network](https://longevitynet.work/).
+Get oriented with [Nomads City](https://nomads.city/) and see a local provider model at [Longevity Network](https://longevitynet.work/).
 
 Original blueprint text is available under [CC BY 4.0](LICENSE.md).

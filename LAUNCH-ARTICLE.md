@@ -1,6 +1,6 @@
 # Help build Longevity City
 
-*Working draft for the wider invitation.*
+The [public invitation](https://raynman1.github.io/longevity-city/) is ready to share. This is the editorial draft. Propose changes to the live article in [`docs/index.html`](docs/index.html).
 
 People come because they built it. They stay because it feels like home.
 
