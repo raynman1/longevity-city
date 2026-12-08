@@ -195,13 +195,13 @@ h2 {
 
 .festival-timing strong { color: var(--ink); }
 
-.craft, .resources, .events {
+.craft, .resources, .events, .sleep {
   padding-block: clamp(2.6rem, 5.5vw, 4.6rem);
 }
 
 .craft { background: var(--white); }
 
-.craft p, .resources p, .events p {
+.craft p, .resources p, .events p, .sleep p {
   max-width: 62ch;
   margin: 1.05rem 0 0;
 }
