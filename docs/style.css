@@ -231,6 +231,35 @@ h2 {
   line-height: 1.4;
 }
 
+.craft h3 {
+  margin: 2rem 0 0;
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  font-weight: 400;
+  letter-spacing: -.03em;
+  line-height: 1.2;
+}
+
+.wayang {
+  max-width: 34rem;
+  margin: 1.3rem 0 0;
+}
+
+.wayang img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+}
+
+.wayang figcaption {
+  margin-top: .45rem;
+  color: var(--quiet);
+  font-size: .9rem;
+  line-height: 1.4;
+}
+
 .resources h3 {
   margin: 1.2rem 0 0;
   font-family: var(--display);

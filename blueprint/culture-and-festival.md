@@ -25,6 +25,18 @@ If anyone knows artists, community hosts, or Hyrox trainers who could bring or l
 
 ![Labu Sayong and other pottery vessels in an Ini Kraf Malaysia display](../docs/images/ini-kraf-pottery.jpg)
 
+### Wayang Kulit
+
+Wayang Kulit is Kelantan's traditional shadow puppetry: leather puppets, a dalang (puppet master), and a gamelan-style ensemble with drums and serunai. We would love a shadow-play night on one of the four April Saturdays, a hands-on workshop for making a leather puppet, and a dalang to tell a tale. The tale could be a traditional one, or a story about longevity, elders, and community.
+
+This is about preserving and celebrating a living heritage art, paying the artists fairly, and giving credit to Kelantanese tradition.
+
+If anyone knows a dalang, a Kelantan troupe, or a puppet maker who would love to be part of this, we would love an intro.
+
+![Photo from a mural at the airport showing a Wayang Kulit performance from Kelantan](../docs/images/wayang-kulit-kelantan.jpg)
+
+Photo from a mural at the airport.
+
 ## Resources for popup communities
 
 Popup gatherings have already shown what it looks like when people choose a place and spend real time together. Longevity City is trying to continue that into everyday life: an in-person node in Forest City that can stay, not only another popup that ends when the month does.
