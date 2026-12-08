@@ -55,6 +55,18 @@ Photo from a mural at the airport.
 
 The longer note is in [Culture and the festival](blueprint/culture-and-festival.md).
 
+## Events
+
+Events are a core part of Longevity City culture. A day can have a morning, an afternoon, and an evening, and a screen in the shared space can show that day's list. Network School did this with the day's [Luma](https://lu.ma) events on display. We love that. We are also inspired by [todo.today](https://todo.today/cnx), Chiang Mai's daily events digest. We are not affiliated with todo.today or Luma. They are inspiration only.
+
+We would love to bring back sailing, DJ nights, DJ lessons, and rock climbing lessons. Those fit alongside the April Saturdays festival and the culture we are seeking, including Ini Kraf and Wayang Kulit.
+
+Teachers stay free. Anyone who runs lessons or regular events, such as a climbing coach, a DJ, or a sailing lead, gets a free stay.
+
+If anyone knows a climbing coach, DJ, or sailor who would love to teach, we would love an intro.
+
+Anyone can propose or list an event by opening a pull request or an [issue](https://github.com/raynman1/longevity-city/issues/new?template=idea.yml). Copy [events/TEMPLATE.md](events/TEMPLATE.md) and follow [events/README.md](events/README.md). A feed or a screen view can be generated from these files later.
+
 ## Resources for popup communities
 
 These gatherings and resources help people see how temporary communities work in the real world. Longevity City is aiming at a permanent node. The list is a draft. Propose another event with an [issue](https://github.com/raynman1/longevity-city/issues/new?template=idea.yml) or a pull request. A useful listing has the name, the place, the dates if you know them, and a link.
@@ -79,6 +91,7 @@ We're exploring March or April 2027 for the first **Longevity Festival**. The fo
 | --- | --- |
 | [Everyday life](blueprint/everyday-life.md) | Places and routines that could make Forest City feel like home |
 | [Culture and the festival](blueprint/culture-and-festival.md) | Live art, music, food, sauna, movement, and a launch month of weekend days |
+| [Events](events/README.md) | A daily list for the shared space, and how to propose one |
 | [Partner-led testing](blueprint/partner-led-testing.md) | Finding and following up with local clinicians and testing providers |
 | [Decision log](DECISIONS.md) | Ideas we adopt, questions we're still working on, and the reasons |
 
