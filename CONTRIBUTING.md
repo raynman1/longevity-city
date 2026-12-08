@@ -1,6 +1,6 @@
 # Contribute to Longevity City
 
-Start with something you would use yourself or something people in Forest City have asked for. A few sentences about the idea, who it would serve, and how you would try it here are enough. If you're visiting, tell us how you would work with someone who lives, works, or runs a space locally.
+This draft is open source. Anyone can contribute, including with a pull request that improves the article itself. Start with something you would use yourself or something people in Forest City have asked for. A few sentences about the idea, who it would serve, and how you would try it here are enough. If you're visiting, tell us how you would work with someone who lives, works, or runs a space locally.
 
 ## Pick the simplest way to help
 

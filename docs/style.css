@@ -195,6 +195,94 @@ h2 {
 
 .festival-timing strong { color: var(--ink); }
 
+.craft, .resources, .events, .sleep {
+  padding-block: clamp(2.6rem, 5.5vw, 4.6rem);
+}
+
+.craft { background: var(--white); }
+
+.craft p, .resources p, .events p, .sleep p {
+  max-width: 62ch;
+  margin: 1.05rem 0 0;
+}
+
+.events {
+  background: var(--white);
+  border-top: 1px solid var(--rule);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.6rem;
+}
+
+.gallery figure { margin: 0; }
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: var(--fog);
+}
+
+.gallery figcaption {
+  margin-top: .45rem;
+  color: var(--quiet);
+  font-size: .9rem;
+  line-height: 1.4;
+}
+
+.craft h3 {
+  margin: 2rem 0 0;
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  font-weight: 400;
+  letter-spacing: -.03em;
+  line-height: 1.2;
+}
+
+.wayang {
+  max-width: 34rem;
+  margin: 1.3rem 0 0;
+}
+
+.wayang img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+}
+
+.wayang figcaption {
+  margin-top: .45rem;
+  color: var(--quiet);
+  font-size: .9rem;
+  line-height: 1.4;
+}
+
+.resources h3 {
+  margin: 1.2rem 0 0;
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  font-weight: 400;
+  letter-spacing: -.03em;
+  line-height: 1.2;
+}
+
+.resource-card {
+  max-width: 62ch;
+  margin-top: 1.2rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--rule);
+}
+
+.resource-card p { margin-top: .7rem; }
+
 .participate {
   border-block: 1px solid var(--rule);
   background: #e3eedf;
@@ -240,7 +328,7 @@ h2 {
 
 @media (max-width: 800px) {
   .wrap { width: min(42rem, calc(100% - 3rem)); }
-  .hero-inner, .story, .participate-inner { grid-template-columns: 1fr; }
+  .hero-inner, .story, .participate-inner, .gallery { grid-template-columns: 1fr; }
   .notebook { max-width: 33rem; }
   .story h2 { max-width: 15ch; }
   .festival h2 { max-width: none; }
