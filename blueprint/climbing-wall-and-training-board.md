@@ -4,9 +4,17 @@ If climbers are being asked to help rebuild, climbers need somewhere to climb. T
 
 This is a proposal. Nothing here is decided, and the space, the format, and the cost are open questions.
 
-<!-- IMAGE PLACEHOLDER: the photo Dom picks goes here, saved as docs/images/climbing-wall-<short-description>.jpg -->
-<!-- ![Describe the photo](../docs/images/climbing-wall-<short-description>.jpg) -->
-<!-- Photo: <short caption>. Photo by <author>, [<license>](<license URL>), via [<source page>](<source URL>). -->
+The kind of thing we mean: a freestanding board whose angle can be adjusted.
+
+<table>
+  <tr>
+    <td width="33%"><a href="https://seriousclimbing.com/products/rockcity-electronically-adjustable-frame-and-panels-kilter-board-12-x-12-30-70-degrees-freestanding"><img src="https://seriousclimbing.com/cdn/shop/files/rockcity_x_kilter_board_freestanding_12_x_12_at_cardiff_3.jpg" alt="Freestanding Rockcity Kilter Board seen from the side, with the actuator arm and support frame behind the overhanging board"></a><br>Photo: Rockcity / Serious Climbing Distribution, from <a href="https://seriousclimbing.com/products/rockcity-electronically-adjustable-frame-and-panels-kilter-board-12-x-12-30-70-degrees-freestanding">their product page</a>.</td>
+    <td width="33%"><a href="https://everlastclimbing.com/products/everactive-freestanding-adjustable-wall-8x10"><img src="https://everlastclimbing.com/cdn/shop/files/EverActive8x10_2_2048x2048.jpg" alt="Climber on a freestanding Essential EverActive adjustable wall, with the side support frame visible"></a><br>Photo: Essential Climbing / Everlast Climbing, from <a href="https://everlastclimbing.com/products/everactive-freestanding-adjustable-wall-8x10">their product page</a>.</td>
+    <td width="33%"><a href="https://awesomewoodys.com/products/home-bouldering-wall-kit"><img src="https://awesomewoodys.com/cdn/shop/files/aw-homewall-01.jpg" alt="Back view of a freestanding Awesome Woodys home bouldering wall outdoors, showing the base frame and angled support legs"></a><br>Photo: Awesome Woodys, from <a href="https://awesomewoodys.com/products/home-bouldering-wall-kit">their product page</a>.</td>
+  </tr>
+</table>
+
+These photos are the makers' product photos. They are linked from the makers' own sites and are not added to this repository.
 
 ## Why a climbing wall
 
