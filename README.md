@@ -36,6 +36,7 @@ We're exploring March or April 2027 for the first **Longevity Festival**. We'll 
 | [Everyday life](blueprint/everyday-life.md) | Places and routines that could make Forest City feel like home |
 | [Culture and the festival](blueprint/culture-and-festival.md) | Live art, music, food, sauna, and gathering spaces |
 | [Partner-led testing](blueprint/partner-led-testing.md) | Finding and following up with local clinicians and testing providers |
+| [Shared visitor apartment](blueprint/shared-visitor-apartment.md) | Dorm-style beds for visitors, with free nights for people who teach a class |
 | [Decision log](DECISIONS.md) | Ideas we adopt, questions we're still working on, and the reasons |
 
 Get oriented with [Nomads City](https://nomads.city/) and see a local provider model at [Longevity Network](https://longevitynet.work/).
