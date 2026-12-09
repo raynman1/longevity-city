@@ -65,6 +65,8 @@ Teachers stay free. Anyone who runs lessons or regular events, such as a climbin
 
 If anyone knows a climbing coach, DJ, or sailor who would love to teach, we would love an intro.
 
+A proposal for where those climbing lessons could happen is in [Climbing wall and training board](blueprint/climbing-wall-and-training-board.md).
+
 Anyone can propose or list an event by opening a pull request or an [issue](https://github.com/raynman1/longevity-city/issues/new?template=idea.yml). Copy [events/TEMPLATE.md](events/TEMPLATE.md) and follow [events/README.md](events/README.md). A feed or a screen view can be generated from these files later.
 
 ## Sleep rooms
@@ -99,6 +101,7 @@ We're exploring March or April 2027 for the first **Longevity Festival**. The fo
 | [Culture and the festival](blueprint/culture-and-festival.md) | Live art, music, food, sauna, movement, and a launch month of weekend days |
 | [Events](events/README.md) | A daily list for the shared space, and how to propose one |
 | [Sleep rooms](docs/rooms/sleep-room-blueprint.md) | Every room designed for sleep, as the baseline |
+| [Climbing wall and training board](blueprint/climbing-wall-and-training-board.md) | A bouldering wall and a training board for regular climbing sessions |
 | [Partner-led testing](blueprint/partner-led-testing.md) | Finding and following up with local clinicians and testing providers |
 | [Decision log](DECISIONS.md) | Ideas we adopt, questions we're still working on, and the reasons |
 
