@@ -35,6 +35,7 @@ We're exploring March or April 2027 for the first **Longevity Festival**. We'll 
 | --- | --- |
 | [Everyday life](blueprint/everyday-life.md) | Places and routines that could make Forest City feel like home |
 | [Culture and the festival](blueprint/culture-and-festival.md) | Live art, music, food, sauna, and gathering spaces |
+| [Red-lens glasses](blueprint/red-lens-glasses.md) | One branded pair of red-lens glasses for every member, for the evening |
 | [Partner-led testing](blueprint/partner-led-testing.md) | Finding and following up with local clinicians and testing providers |
 | [Decision log](DECISIONS.md) | Ideas we adopt, questions we're still working on, and the reasons |
 
